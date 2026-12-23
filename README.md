@@ -6,7 +6,7 @@
 
 | Membre | Rôle dans l'équipe | Compte GitHub |
 |---|---|---|
-| Mohamed BOUHADI | Développement / Base de données | @username |
+| Mohamed BOUHADI | Développement / Base de données | [@mohamedbouhad541-hash](https://github.com/mohamedbouhadi541-hash) |
 | Youssef HMAMOUCH | Développement / Intégration | [@HMAMOUCHYOUSSEF](https://github.com/HMAMOUCHYOUSSEF) |
 | Zaid OUALAARBI | BI / Tableaux de bord | [@ZaidOUALAARBI](https://github.com/ozaid2268-cpu) |
 | Nada BELOKDA | Frontend / Documentation | [@NadaBelokda] (https://github.com/nada-bl) |
