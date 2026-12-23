@@ -9,7 +9,7 @@
 | Mohamed BOUHADI | Développement / Base de données | @username |
 | Youssef HMAMOUCH | Développement / Intégration | [@HMAMOUCHYOUSSEF](https://github.com/HMAMOUCHYOUSSEF) |
 | Zaid OUALAARBI | BI / Tableaux de bord | [@ZaidOUALAARBI](https://github.com/ozaid2268-cpu) |
-| Nada BELOKDA | Frontend / Documentation | @username |
+| Nada BELOKDA | Frontend / Documentation | [@NadaBelokda] (https://github.com/nada-bl) |
 
 Variante : V__ - secteur : ____
 
